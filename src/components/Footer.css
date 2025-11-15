@@ -1,0 +1,33 @@
+.footer {
+    padding: 20px 0;
+    color: #666;
+    font-size: 0.85em;
+}
+
+.footer-links {
+    display: flex;
+    justify-content: space-between;
+    border-top: 1px solid #eee;
+    padding-top: 20px;
+}
+
+.footer-item {
+    flex-basis: 30%;
+}
+
+.footer-item strong {
+    display: block;
+    margin-bottom: 5px;
+    color: #333;
+}
+
+.footer-item p {
+    margin: 0;
+}
+
+.copyright {
+    text-align: right;
+    margin-top: 15px;
+    font-size: 0.8em;
+    color: #999;
+}

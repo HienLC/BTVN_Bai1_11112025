@@ -1,0 +1,75 @@
+.main-profile {
+    padding: 20px 0;
+}
+
+.profile-card {
+    display: flex;
+    gap: 50px;
+    align-items: flex-start;
+}
+
+.profile-image-container {
+    flex-basis: 35%;
+    display: flex;
+    justify-content: center;
+}
+
+.profile-photo {
+    width: 250px; 
+    height: 250px; 
+    border-radius: 50%;
+    object-fit: cover;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.profile-details {
+    flex-basis: 65%;
+}
+
+.profile-details h2 {
+    font-size: 2.5em;
+    margin-bottom: 5px;
+}
+
+.about-me-title {
+    font-weight: bold;
+    color: #666;
+    margin-bottom: 15px;
+    text-transform: uppercase;
+    font-size: 0.8em;
+}
+
+.about-me-text {
+    margin-bottom: 30px;
+}
+
+.action-buttons {
+    display: flex;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.btn {
+    border: none;
+    padding: 15px 20px;
+    border-radius: 50%;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    width: 100px;
+    height: 100px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 0.9em;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.btn-resume { background-color: #92d45c; }
+.btn-research { background-color: #ff9933; }
+.btn-outreach { background-color: #4dc2c0; }
+.btn-personal { background-color: #b0b0b0; }
+
+.btn:hover {
+    opacity: 0.9;
+}

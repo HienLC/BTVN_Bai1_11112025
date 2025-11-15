@@ -1,0 +1,36 @@
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 0;
+    border-bottom: 3px solid #f0f0f0;
+    margin-bottom: 20px;
+}
+
+.header-left {
+    display: flex;
+    align-items: baseline;
+}
+
+.header-left .name {
+    font-weight: bold;
+    font-size: 1.2em;
+    margin-right: 10px;
+    color: #333;
+}
+
+.header-left .title {
+    color: #888;
+    font-size: 0.9em;
+}
+
+.header-right a {
+    margin-left: 15px;
+    text-decoration: none;
+    color: #555;
+    font-size: 0.9em;
+}
+
+.header-right a:hover {
+    color: #000;
+}
